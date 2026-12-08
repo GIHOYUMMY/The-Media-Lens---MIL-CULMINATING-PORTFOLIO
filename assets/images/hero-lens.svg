@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" role="img" aria-labelledby="title desc">
+<title id="title">The Media Lens — a visitor exploring a globe of media</title>
+<desc id="desc">A museum visitor looks toward a luminous blue globe surrounded by symbols of print, radio, film, photography and digital media.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#102d4b"/><stop offset=".55" stop-color="#081c32"/><stop offset="1" stop-color="#061323"/></linearGradient>
+ <radialGradient id="ocean" cx="35%" cy="30%"><stop stop-color="#69d7ed"/><stop offset=".48" stop-color="#247db5"/><stop offset="1" stop-color="#123c68"/></radialGradient>
+ <linearGradient id="gold" x2="1" y2="1"><stop stop-color="#f4d99a"/><stop offset="1" stop-color="#c58b43"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="14"/></filter>
+ <clipPath id="globeClip"><circle cx="565" cy="285" r="174"/></clipPath>
+</defs>
+<rect width="1000" height="620" fill="url(#bg)"/>
+<circle cx="565" cy="285" r="220" fill="#39b8e0" opacity=".13" filter="url(#glow)"/>
+<g fill="none" stroke="#67cce5" opacity=".32"><ellipse cx="565" cy="285" rx="310" ry="125" transform="rotate(-18 565 285)"/><ellipse cx="565" cy="285" rx="355" ry="170" transform="rotate(28 565 285)"/><path d="M110 500Q500 420 920 500" stroke-dasharray="4 12"/></g>
+<!-- central globe -->
+<circle cx="565" cy="285" r="190" fill="#52c8e9" opacity=".16" filter="url(#glow)"/>
+<circle cx="565" cy="285" r="174" fill="url(#ocean)" stroke="#b8eff7" stroke-width="3"/>
+<g clip-path="url(#globeClip)" fill="#b8d9c8" opacity=".9">
+ <path d="M440 165l38-24 49 12 18 29-22 25-5 39-32 14-15 39-35-5-15-36-34-18 10-42Z"/>
+ <path d="M550 145l42-20 48 17 27 37-18 26-34-4-17 28-30-12-18-31-31-9Z"/>
+ <path d="M590 265l43-23 42 15 25 44-24 33-9 51-40 32-31-24 5-48-30-31Z"/>
+ <path d="M455 310l34-16 27 20 3 40-24 48-28-10-22-44Z"/>
+ <path d="M680 155l38-11 25 29-18 28-38-8Z"/>
+</g>
+<g clip-path="url(#globeClip)" fill="none" stroke="#d9f7fb" opacity=".38"><ellipse cx="565" cy="285" rx="80" ry="174"/><ellipse cx="565" cy="285" rx="145" ry="174"/><path d="M392 285h346M410 220q155 65 310 0M410 350q155-65 310 0"/></g>
+<circle cx="565" cy="285" r="185" fill="none" stroke="url(#gold)" stroke-width="4"/>
+<!-- media orbit nodes -->
+<g stroke="#f1d69b" stroke-width="2.5" fill="#102d4b">
+ <g transform="translate(250 165)"><circle r="48"/><rect x="-25" y="-19" width="50" height="38" rx="4"/><path d="M-15-10h30M-15 0h22M-15 10h28" stroke="#f1d69b"/></g>
+ <g transform="translate(830 170)"><circle r="48"/><path d="M-23-12q23-24 46 0v24q-23 24-46 0Z"/><path d="M-13-5h26M-13 5h26"/></g>
+ <g transform="translate(820 405)"><circle r="48"/><rect x="-25" y="-17" width="50" height="34" rx="6"/><circle r="10"/><path d="M-17-24h15"/></g>
+ <g transform="translate(300 420)"><circle r="48"/><path d="M-25-15h50v30h-50zM-14-24h28v9h-28z"/><path d="M-15-6h30M-15 3h30"/></g>
+</g>
+<g fill="#f5e5c3" font-family="Arial,sans-serif" font-size="13" letter-spacing="2"><text x="250" y="230" text-anchor="middle">PRINT</text><text x="830" y="235" text-anchor="middle">BROADCAST</text><text x="820" y="470" text-anchor="middle">DIGITAL</text><text x="300" y="485" text-anchor="middle">PHOTOGRAPHY</text></g>
+<!-- visitor silhouette in foreground -->
+<g fill="#061323"><path d="M465 620v-82q0-66 53-91l47-18 48 18q54 25 54 91v82Z"/><circle cx="565" cy="410" r="39"/><path d="M525 414q3-62 43-68 40 6 43 68l-13 24h-60Z"/></g>
+<path d="M455 620q8-82 55-100l55 24 55-24q48 18 56 100" fill="#0a2037" stroke="#244e70" stroke-width="3"/>
+<path d="M565 475l-20 42 20 18 20-18Z" fill="url(#gold)" opacity=".9"/>
+<text x="565" y="590" text-anchor="middle" font-family="Georgia,serif" font-size="22" letter-spacing="5" fill="#e5f5f8">MEDIA CONNECTS OUR WORLD</text>
+</svg>
